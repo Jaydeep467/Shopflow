@@ -41,6 +41,12 @@ PostgreSQL (6 tables, compound indexes)
 | 30 tests           | Auth, cart, orders, products            |
 | Cypress E2E        | Catalog, cart, checkout, admin          |
 
+## TEST SCREENSHOTS
+
+<img width="1920" height="1080" alt="Screenshot 2026-04-26 151913" src="https://github.com/user-attachments/assets/acee5ab7-f9f2-4596-82c6-5c71718dc889" />
+<img width="1920" height="1080" alt="Screenshot 2026-04-26 152040" src="https://github.com/user-attachments/assets/1bfd2185-7ede-44d3-b2ed-18cc8b0eaccb" />
+
+
 ## Quickstart
 
 ```bash
